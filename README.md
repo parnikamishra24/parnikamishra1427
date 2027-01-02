@@ -26,6 +26,11 @@ A bare-metal data logger on an STM32 Nucleo board.
    
 -The Random Forest model achieved 75% test accuracy, showing promising initial results.
 
+### VLSI
+
+### Task 1: Specify logic 
+
+
 ## 🛠️ Skills and tools
 
 - **Languages:** C, Python
